@@ -1,0 +1,18 @@
+# ============================================================
+# Yerel Yapay Zeka (Local AI Bot) - Gereksinimler
+# ============================================================
+
+# --- Arayüz ---
+streamlit>=1.35.0
+
+# --- Veritabanı Bağlantısı ---
+pyodbc>=5.0.0
+
+# --- HTTP İstemcisi (Ollama API) ---
+requests>=2.31.0
+
+# --- Dosya İşleme ---
+pypdf>=4.0.0           # PDF okuma
+python-docx>=1.1.0     # Word (.docx) okuma
+SpeechRecognition>=3.10.0  # STT: Google ses tanıma motoru
+edge-tts>=6.1.9            # Faz 4: Microsoft Neural TTS (tr-TR-EmelNeural / en-US-AriaNeural)

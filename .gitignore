@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.mdf
+*.ldf
+*.db
+response_*.mp3
+response.mp3
+.env
